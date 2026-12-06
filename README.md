@@ -2,7 +2,13 @@
 
 # Seal Engine
 
-**A game engine made for people first, with AI built in.**
+Please note that this README is a placeholder and will be rewritten from scratch next week.
+In terms of roadmap capabilities, the current private Seal repo is at 0.8, but I've decided not to publish 0.3 or later until they're properly tested, to keep users projects safe.
+A lot of time went into researching the new rendering pipeline and speculative computation, and into finding what could safely be moved to the GPU or multithreaded.
+A lot of time will also go into identifying UI issues and deciding what must be fixed right away.
+My key goal is to build a great editor that safely uses approaches no other engine has tried, to reach never-seen-before performance and stability.
+
+**A game engine made for people first, with AI built in.** 
 
 Seal is a 2D and 3D game engine and editor, written from scratch in Rust. You can build a whole game by clicking: pick a template, place objects, set their values in the Inspector, and wire up behaviour with visual graphs. When you want help, AI tools can work inside the same editor. Every change they make goes through the same undo history as yours, and you approve it before it happens.
 
@@ -101,6 +107,18 @@ Visual graphs with events, variables, branches, loops, functions and state machi
 - **Text:** Fluent for localised messages, and skrifa for fonts.
 - **Files:** SealText (`.seal` and related extensions), plain and diff-friendly.
 - **Tests:** 1,540 automatic tests, including snapshots of every editor panel. CI builds and tests on Windows, Linux and macOS.
+
+Before the renderer is built into Seal, its design was tested in a separate research bench (Rust + wgpu, Vulkan, hardware ray queries) on an RX 6900 XT.
+**Results on Intel Sponza** (image error = FLIP against a 1,024-sample path-traced reference, same tone map for every renderer; lower is better)
+
+| Renderer | FLIP at 4K | GPU frame 1080p / 4K | Blender cycles as a reference point
+|---|---|---|
+| Seal bench | **0.068** | 5.0 / 16.3 ms |
+| Blender EEVEE | 0.108 | offline |
+| Very big engine 1 | 0.126 | 16.0 / 56.2 ms |
+| Big open-source engine 1 | 0.131 | ≈9.1 / ≈20.4 ms |
+
+Four build rounds then cut the native 4K frame from 16.3 to **11.5 ms** at the same image error and GPU memory by about **0.9 GB**. Temporal upscaling from 67 % resolution brings 4K to **6.1 ms**.
 
 ## Roadmap
 
