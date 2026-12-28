@@ -2,8 +2,8 @@
 
 # Seal Engine
 
-Please note that this README is a placeholder and will be rewritten from scratch next week.
-In terms of roadmap capabilities, the current private Seal repo is at 0.8, but I've decided not to publish 0.3 or later until they're properly tested, to keep users projects safe.
+Please note that this README is a placeholder and will be rewritten from scratch next month.
+In terms of roadmap capabilities, the current private Seal repo is at 0.9, but I've decided not to publish 0.3 or later until they're properly tested, to keep users projects safe.
 A lot of time went into researching the new rendering pipeline and speculative computation, and into finding what could safely be moved to the GPU or multithreaded.
 A lot of time will also go into identifying UI issues and deciding what must be fixed right away.
 My key goal is to build a great editor that safely uses approaches no other engine has tried, to reach never-seen-before performance and stability.
