@@ -30,7 +30,7 @@ Subject to this license, the Licensor grants You a worldwide, non-exclusive, non
 
 ## 3. Royalty
 
-1. **Rate and threshold.** A Product owes **4%** of its Gross Revenue above **US$250,000 lifetime per Product**.
+1. **Rate and threshold.** A Product owes **1%** of its Gross Revenue above **US$250,000 lifetime per Product** and changes to **3%** above **US$1,000,000 lifetime per Product**.
 2. **Gross Revenue** is all money You or Your affiliates receive from the Product worldwide, before deducting platform fees, taxes, refunds, publisher cuts or costs. It includes:
    - sales, subscriptions, in-app purchases and DLC;
    - advertising, sponsorship and licensing income from the Product;
