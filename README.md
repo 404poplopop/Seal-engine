@@ -20,7 +20,7 @@ Current release: **0.2**, the complete 2D feature set. See [CHANGELOG.md](CHANGE
 - **AI built in, and you stay in charge.** The editor has a built-in MCP server, so AI assistants can read your project and make changes through the same commands as the menus. With **Ask before each change** on, nothing happens until you press **Allow**. Every change is one undo step, and every request is logged in the project.
 - **Plain-text projects.** Scenes, prefabs, graphs, UI screens and settings are readable text files. They diff cleanly in version control, and both people and AI tools can read and edit them.
 - **Fast and safe.** Rust throughout. Packaged games run their graphs compiled ahead of time to Rust. Physics runs in deterministic mode, and every file loader is fuzzed with damaged input.
-- **A fair license.** Free until a game earns US$250,000; after that, 4% of revenue above that amount. Modding is encouraged.
+- **A fair license.** Free until a game earns US$250,000; after that, 1% of revenue above that amount, 3% above US$1,000,000. Modding is encouraged.
 
 ## Getting started
 
