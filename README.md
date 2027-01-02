@@ -149,10 +149,20 @@ Each release has an exit test: a real game or task that has to work before the r
 ## Status and license
 
 Seal source code is publicly viewable in this repository, but Seal is **not open source**. Reading the code does not grant any right beyond the [license](LICENSE.md).
+The main reason for this is cost. As much as I **wanted to go fully open source**, if this project blows up, I won't be able to properly maintain it on enthusiasm alone.
+It's one thing to make my own games and spend thousands of dollars fixing only the issues I encounter along the way. It's an entirely different story to fix thousands of bugs, address suggestions, and implement features that other users need.
+The same goes for security. I know I would never intentionally introduce malicious code into the project, but I can't vouch for every contributor.
+Even a well-intentioned PR, if not properly tested, can expose users to critical vulnerabilities. Reviewing and testing those contributions alone would cost a lot.
+For these reasons, I've made the license and royalty terms as permissive as possible while still ensuring the project's long-term financial sustainability.
+For the same security reasons, I develop Seal in a private repository first, where I can experiment with new ideas without breaking anything for users or accidentally exposing personal data that might slip into a commit.
+I won't abandon Seal. It's become the primary engine I use for my own projects. 
+I also won't change the royalty rates for the next five years. 
+If I ever decide to change them, I'll give you at least two years' notice before the new rates take effect.
+The public version of Seal will **always be free to download and install**. However, I may charge for developing custom forks tailored to your specific needs. If you're interested in that, feel free to reach out!
 
 A short summary of the terms (the license is the authority if anything is unclear):
 
-- A Product owes **4%** of its Gross Revenue above **US$250,000** lifetime per Product.
+- A Product owes 1% of its Gross Revenue above US$250,000 lifetime per Product and changes to 3% above US$1,000,000 lifetime per Product.
 - Modding is encouraged.
 - Seal does not include copyleft-licensed dependencies. A copyleft dependency is a bug and will be removed.
 
